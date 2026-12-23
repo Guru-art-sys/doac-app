@@ -1,5 +1,5 @@
 // アプリを更新したら、この番号を変える（doac/build.mjs は自動で変える）
-const CACHE = 'doac-app-vb210eefc22a9';
+const CACHE = 'doac-app-v794568739506';
 const FILES = ['./', 'icon-180.png', 'icon-192.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
